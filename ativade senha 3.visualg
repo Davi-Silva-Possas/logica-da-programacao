@@ -1,0 +1,18 @@
+algoritmo//senha
+
+  var
+  senha: caracter 
+  
+
+  inicio
+  escreval("digite a senha ")
+  leia (senha)
+ 
+  enquanto
+senha <> "senha123"
+faca
+escreval("SENHA INCORRETA")
+leia (senha)
+fimenquanto
+
+  fimalgoritmo
