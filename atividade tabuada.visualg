@@ -1,0 +1,18 @@
+algoritmo//tabuada
+
+
+   var
+   tabuada:inteiro
+   numero:inteiro
+   a: inteiro
+   inicio
+   escreval("digite um numero interio positivo")
+   leia(numero)
+   limpatela
+ para a de 1 ate 10 faca
+ tabuada <- numero * a 
+   escreval("o resultado é:  ")
+   escreval(tabuada)
+  
+fimpara
+   fimalgoritmo
