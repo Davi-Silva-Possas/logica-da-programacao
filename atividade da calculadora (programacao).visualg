@@ -1,0 +1,44 @@
+algoritmo//calculadora
+
+var 
+   operacao: caracter
+   
+   soma, subtracao, multiplicacao, divisao: real
+   numero1, numero2: real
+
+inicio
+
+   escreval("escolha um tipo de operaçao abaixo")
+   escreval("--------------------------------------")
+   escreval("para soma use 1, para subtracao 2, multiplicacao 3 e divisão 4")
+   escreval("digite o tipo de operação que voce quer.")
+   leia(operacao)
+   
+   escreval("digite o primero numero")
+   leia(numero1)
+   escreval("digite o segundo numero")
+   leia(numero2)
+
+   soma <- (numero1 + numero2)
+   subtracao <- (numero1 - numero2)
+   multiplicacao <- (numero1 * numero2)
+   divisao <- (numero1 / numero2)
+     
+ 
+   escolha operacao 
+   caso "1"
+      escreval("a resposta da soma foi ", soma)
+   caso "2"
+      escreval("a resposta da subtração foi ", subtracao)  
+   caso "3"
+      escreval("a multiplicação é ", multiplicacao)
+   caso "4"
+   se (numero2 = 0) entao escreval ("número invalido") 
+   senao
+      escreval("sua divisão foi igual a ", divisao)
+      fimse
+   outrocaso
+      escreval("sua escolha é invalida")
+
+   fimescolha
+fimalgoritmo
