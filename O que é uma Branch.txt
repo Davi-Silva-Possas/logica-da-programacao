@@ -1,0 +1,12 @@
+O que é uma Branch?
+
+R: Uma Branch é como a cópia de um arquivo principal porém podendo ter alterações diferentes ao longo do tempo, como o próprio nome diz, sendo uma ramificação ou "galho". 
+
+
+Para que ela serve? 
+
+R: O Branch serve para fazer alterações nos arquivos sem ter o medo de acabar perdendo ele ou também sem ter medo de algo dar errado com o arquivo principal.
+
+Aplicações Práticas: Cite e explique 3 exemplos reais na programação onde o uso de uma Branch é fundamental.
+
+R: uma aplicação que pode ser feita e se caso alguém queira usar a estrutura de um código já feito mas para um objetivo diferente do que o original, ou também caso algum dos arquivos de um site dê errado e utilizem um Branch para resolver o problema substituindo o arquivo invés de ter que fazer um novo, um Branch também pode ser útil para caso o arquivo principal dê errado, pois seria possível utilizar o Branch no lugar.
